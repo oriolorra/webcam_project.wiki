@@ -15,3 +15,8 @@ The flexi application reads the left finger flexi sensor. If your finger is stra
 
 The servo motor application could be found in the folder of “pwm_arduino”. This application works with ROS and it has to enter the velocity (always inside the range of the motor) and the motor goes to this velocity. For further information read the “arduino-motor.pdf”.
 
+Juan Pedro López
+Oriol Orra
+Ismael Rodriguez
+Carles Oró
+
