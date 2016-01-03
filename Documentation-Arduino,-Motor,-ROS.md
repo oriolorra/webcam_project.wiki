@@ -5,11 +5,11 @@ As it is mentioned before, to determine the desired parameters it is used the eq
 
 y = m*x + b
 
-It is known that the motor can reach a maximum speed of 70rpm, and this is obtained at 0º. In the other hand, at 90º there is no velocity.
+It is known that the motor can reach a maximum speed of 60rpm, and this is obtained at 0º. In the other hand, at 90º there is no velocity.
 
 The slope of a line can be determined by:
 
-m = -9/7
+m = -9/6
 
 Afterwards, it is isolated the parameter b as follows:
 
@@ -17,7 +17,7 @@ Afterwards, it is isolated the parameter b as follows:
 
 To sum up, the equation of a line should look like this.
 
-y = -9/7*x + 90
+y = -9/6*x + 90
 
 Where:
 y = the input angle of the motor in degrees
